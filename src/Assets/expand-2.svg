@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="39.094" height="39.094" viewBox="0 0 39.094 39.094">
+  <g id="expand-2" transform="translate(2.469 2.469)">
+    <path id="Path_10456" data-name="Path 10456" d="M24.361,12v4.944a7.416,7.416,0,0,1-7.417,7.417H12" transform="translate(10.022 10.022)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/>
+    <path id="Path_10457" data-name="Path 10457" d="M3,15.361V10.417A7.416,7.416,0,0,1,10.417,3h4.944" transform="translate(-3 -3)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/>
+    <path id="Path_10458" data-name="Path 10458" d="M24.361,15.361V3H12" transform="translate(10.022 -3)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/>
+    <line id="Line_49" data-name="Line 49" y1="13.753" x2="12.034" transform="translate(22.121 0)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/>
+    <path id="Path_10459" data-name="Path 10459" d="M3,12V24.361H15.361" transform="translate(-3 10.022)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/>
+    <line id="Line_50" data-name="Line 50" x1="13.753" y2="12.034" transform="translate(0 22.121)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/>
+  </g>
+</svg>
